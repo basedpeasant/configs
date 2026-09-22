@@ -4,6 +4,7 @@
   inputs = {
     # NixOS official package source, using the nixos-25.11 branch here
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
     home-manager = {
       url = "github:nix-community/home-manager/release-26.05";
       # The `follows` keyword in inputs is used for inheritance.
@@ -47,9 +48,14 @@
       url = "github:AvengeMedia/DankMaterialShell/stable";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    llama-cpp = {
+      url = "github:ggml-org/llama.cpp";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
-  outputs = { self, nixpkgs, home-manager, kimi-cli, nix-vscode-extensions, ethereum, plasma-manager, neovim-nightly, opencode, ... }@inputs: let
+  outputs = { self, nixpkgs, home-manager, kimi-cli, nix-vscode-extensions, ethereum, plasma-manager, neovim-nightly, opencode, llama-cpp, nixpkgs-unstable, ... }@inputs: let
      username = "yash";
   in {
     nixosConfigurations.based-department = nixpkgs.lib.nixosSystem {
@@ -76,6 +82,8 @@
             inherit ethereum;
 	    inherit neovim-nightly;
 	    inherit opencode;
+	    inherit llama-cpp;
+	    inherit nixpkgs-unstable;
           };
         }
       ];

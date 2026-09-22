@@ -5,6 +5,25 @@
 { config, pkgs, ... }:
 {
 
+  services.tailscale = {
+    # Enable tailscale at startup
+    enable = true;
+
+    # If you would like to use a preauthorized key, set
+    # authKeyFile = "/run/secrets/tailscale_key";
+    # Note: maximum expire time is 90 days
+  };
+
+  # for distrobox
+  virtualisation.podman = {
+    enable = true;
+    dockerCompat = true;
+  };
+
+  services.mullvad-vpn.enable = true;
+  # services.mullvad-vpn.gui.enable = true;
+  services.mullvad-vpn.package = pkgs.mullvad-vpn;
+
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
   # Bootloader.

@@ -15,7 +15,9 @@ vim.pack.add {
     'https://github.com/jake-stewart/multicursor.nvim',
     'https://github.com/lewis6991/gitsigns.nvim',
     'https://github.com/miikanissi/modus-themes.nvim',
-    'https://github.com/savq/melange-nvim'
+    'https://github.com/savq/melange-nvim',
+    'https://github.com/fe-lang/nvim-fe',
+    'https://github.com/ajdm-jakiur/fleury.nvim'
 }
 
 require('oil').setup(oilconfig)
@@ -23,6 +25,9 @@ require('nvim-treesitter').setup {
   -- Directory to install parsers and queries to (prepended to `runtimepath` to have priority)
   install_dir = vim.fn.stdpath('data') .. '/site'
 }
+
+-- Fe lang setup
+require('nvim_fe').setup()
 
 require('telescope').setup{
   defaults = {

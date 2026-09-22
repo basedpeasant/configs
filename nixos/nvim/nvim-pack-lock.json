@@ -8,6 +8,10 @@
       "rev": "ce34ad9e69cb6a2d9f71017f4cb090195fb9fc09",
       "src": "https://github.com/ej-shafran/compile-mode.nvim"
     },
+    "fleury.nvim": {
+      "rev": "9896033de5358f85e142e8aacbdc1976ec39b016",
+      "src": "https://github.com/ajdm-jakiur/fleury.nvim"
+    },
     "gitsigns.nvim": {
       "rev": "0d797daee85366bc242580e352a4f62d67557b84",
       "src": "https://github.com/lewis6991/gitsigns.nvim"
@@ -40,6 +44,10 @@
       "rev": "cf2a288696b03d0934da713d66c6d71557b5c997",
       "src": "https://github.com/rose-pine/neovim"
     },
+    "nvim-fe": {
+      "rev": "7735234ff5ffe18a5751be7789254c1edf449715",
+      "src": "https://github.com/fe-lang/nvim-fe"
+    },
     "nvim-treesitter": {
       "rev": "7caec274fd19c12b55902a5b795100d21531391f",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
@@ -55,6 +63,18 @@
     "telescope.nvim": {
       "rev": "cfb85dcf7f822b79224e9e6aef9e8c794211b20b",
       "src": "https://github.com/nvim-telescope/telescope.nvim"
+    },
+    "token": {
+      "rev": "5dbcf002a9ac7eda4fb78fe5a7ceaaac8162e511",
+      "src": "https://github.com/ThorstenRhau/token"
+    },
+    "vesper.nvim": {
+      "rev": "1717b1ad657c94bec3fc2bdebb0c55452d9fe46d",
+      "src": "https://github.com/datsfilipe/vesper.nvim"
+    },
+    "vim-vyper": {
+      "rev": "906b3293830ac9d27226bb649ec9a6b3052c57c9",
+      "src": "https://github.com/vyperlang/vim-vyper"
     },
     "which-key.nvim": {
       "rev": "3aab2147e74890957785941f0c1ad87d0a44c15a",

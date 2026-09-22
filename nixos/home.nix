@@ -1,4 +1,4 @@
-{ config, pkgs, kimi-cli, nix-vscode-extensions, ethereum, plasma-manager, neovim-nightly, opencode, ... }:
+{ config, pkgs, kimi-cli, nix-vscode-extensions, ethereum, plasma-manager, neovim-nightly, opencode, llama-cpp, nixpkgs-unstable, ... }:
 
 {
 
@@ -42,7 +42,7 @@
     discord
     gimp
     krita
-    brave
+    nixpkgs-unstable.legacyPackages.${pkgs.system}.brave-origin
     # telegram-desktop # this isn't working
 
     # niri related
@@ -92,41 +92,43 @@
     git
     tmux
     zellij
-    lazygit
     kimi-cli.packages.${pkgs.system}.default
     opencode.packages.${pkgs.system}.default
+    llama-cpp.packages.${pkgs.system}.default
     sqlitebrowser
-
     jq
     devenv
     pnpm
     nodejs_24
-    deno
-    bun
-    niri
-    # bitwarden-desktop # upstream issue with insecure electron version can enable again once fixed
     libreoffice
     valgrind
     gnumake
     mpv
+    deno
+
+    niri
+    # bitwarden-desktop # upstream issue with insecure electron version can enable again once fixed
+
+    # questionably useful programs
+    ranger
+    lazygit
 
     #dev
     pkg-config
-    #docker
-    #docker-compose
+    distrobox
 
     # safety
     age
 
     # languages
     gcc
-    # clang
     clang-tools
     zig
     zls
     rustup
     typescript-language-server
-    # dmd # getting error with nullptr lol
+    #dmd # getting error with nullptr lol
+    ldc
     uv
     python3
     ruff
@@ -134,8 +136,8 @@
     gopls
     libllvm
     gdb
+    gf
     cmake
-    c3c
 
     # # for dms
     dgop
@@ -147,7 +149,7 @@
     dms-shell
 
     ethereum.packages.${pkgs.system}.solidity-language-server
-    ethereum.packages.${pkgs.system}.foundry
+    #ethereum.packages.${pkgs.system}.foundry # installed in distrobox
 
     pciutils # lspci
     usbutils # lsusb
